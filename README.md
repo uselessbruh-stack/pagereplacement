@@ -2,6 +2,8 @@
 
 An interactive visualization tool for Operating System page replacement algorithms. Understand how virtual memory management works by visualizing different page replacement strategies in real-time.
 
+![Page Replacement Visualizer preview](./preview.png)
+
 ## Overview
 
 Page Replacement Visualizer is an educational web application that demonstrates various page replacement algorithms used in operating systems for virtual memory management. It provides interactive simulations showing how different algorithms handle page faults and memory allocation decisions.
